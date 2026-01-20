@@ -1,0 +1,6 @@
+INFO 2026-01-19 Application started
+INFO 2026-01-19 User logged in
+ERROR 2026-01-19 Database connection failed
+INFO 2026-01-19 Retrying connection
+ERROR 2026-01-19 Timeout occurred
+INFO 2026-01-19 Application stopped
